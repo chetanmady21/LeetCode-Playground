@@ -27,4 +27,4 @@ class ZigZagConversation {
 }
 
 console.log(new ZigZagConversation().convert("PAYPALISHIRING", 3)); // Solution --> PAHNAPLSIIGYIR
-console.log(new ZigZagConversation().convert("PAYPALISHIRING", 4)); // Solution -->
+console.log(new ZigZagConversation().convert("PAYPALISHIRING", 4)); // Solution --> PINALSIGYAHRPI
