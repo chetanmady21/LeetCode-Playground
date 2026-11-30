@@ -1,3 +1,4 @@
+//run command :  npm run longestPalindrome 
 class LongestPalindrome {
 
     LongestPalindrome() {

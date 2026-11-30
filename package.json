@@ -8,6 +8,8 @@
   "main": "index.js",
   "scripts": {
     "zigzag": "tsx src/strings/zigZagConversation.ts",
+    "longestPalindrome": "tsx src/strings/longestPalindrome.ts",
+    "containerWithMostWater": "tsx src/arrays/containerWithMostWater.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "devDependencies": {
